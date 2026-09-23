@@ -1,0 +1,46 @@
+name: Denis Gitau Njatha
+contact:
+  phone: "+254746542699"
+  email: "denisgitaustudy@gmail.com"
+  location: "Nairobi, Kenya"
+  portfolio: "https://gitauportfolio.vercel.app"
+  linkedin: "https://linkedin.com/in/denis-gitau"
+
+base_summary: >
+  Head of IT and engineering leader with progressive ownership across digital platforms,
+  cloud infrastructure, cybersecurity, integrations, and operational resilience in regulated
+  financial services. Promoted after shipping enterprise motor insurance channels, payment
+  rails, hybrid infrastructure modernisation, and measurable reliability outcomes.
+
+highlights:
+  - Promoted to Head of IT; accountable for technology strategy, platform engineering, and cyber risk governance.
+  - Built and operated digital insurance platforms with React, Node/Express, PostgreSQL, and Redis/BullMQ.
+  - Led infrastructure modernisation and disaster recovery with 98.3% uptime and defined RTO/RPO posture.
+  - Implemented payment and integration controls for production-grade financial workflows.
+  - Improved operational reliability through monitoring, automation, IaC, and engineering governance (~60% less manual ops).
+
+variants:
+  cv_fullstack.pdf:
+    headline: "Head of IT | Senior Full-Stack Engineer | React, Node.js, PostgreSQL, API Integrations"
+    bullets:
+      - "End-to-end product delivery across frontend, backend, payments, and enterprise data layers."
+      - "Strong experience in regulated insurance workflows, government registries, and idempotent payment rails."
+      - "Production debugging, performance optimisation, secure coding, and release discipline."
+  cv_platform_devops.pdf:
+    headline: "Head of IT | Senior Platform/DevOps Engineer | AWS, Kubernetes, CI/CD, Reliability"
+    bullets:
+      - "Cloud and container platform operations in high-availability regulated contexts."
+      - "CI/CD automation, observability, and IaC for resilient production systems."
+      - "Disaster recovery planning and operational governance with measurable uptime outcomes."
+  cv_leadership.pdf:
+    headline: "Head of IT | Engineering Leadership | Architecture Governance | Digital Transformation"
+    bullets:
+      - "Translate multi-year technology strategy into execution with measurable commercial outcomes."
+      - "Lead cross-functional engineering initiatives with C-level partnership and risk-aware delivery."
+      - "Drive architecture standards, cybersecurity posture, reliability, and engineering excellence."
+  cv_data_bi.pdf:
+    headline: "Head of IT | Data/BI Engineering Leadership | AWS Glue, Redshift, QuickSight, ETL"
+    bullets:
+      - "Enable data platforms and analytics-ready models that support leadership decisions."
+      - "Develop dashboards and data products for operational and commercial insight."
+      - "Apply governance, quality, and reliability controls for trustworthy data workflows."
