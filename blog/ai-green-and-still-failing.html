@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Artificial Intelligence Is Green — and Still Failing | Denis Gitau Njatha</title>
+  <meta name="description" content="Notes from the CIO100 2026 Matrix Stage talk on AI decision integrity, silent model failure, and how BIMA Watchtower governs production AI in regulated insurance.">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <style>
+    body { padding: 24px; }
+    .article-wrap { max-width: 900px; margin: 0 auto; }
+    .article-card {
+      display: block;
+      background: var(--eerie-black-2);
+      border: 1px solid var(--jet);
+      border-radius: 16px;
+      padding: 28px;
+    }
+    .article-hero {
+      width: 100%;
+      max-height: 460px;
+      object-fit: cover;
+      object-position: center 20%;
+      border-radius: 14px;
+      margin: 16px 0 22px;
+      display: block;
+    }
+    .article-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      color: var(--light-gray-70);
+      font-size: var(--fs-7);
+    }
+    .article-card h1 {
+      margin: 10px 0 12px;
+      color: var(--white-2);
+      font-size: var(--fs-1);
+      line-height: 1.3;
+    }
+    .article-card h2 {
+      margin: 24px 0 10px;
+      color: var(--white-2);
+      font-size: var(--fs-3);
+    }
+    .article-card p,
+    .article-card li {
+      color: var(--light-gray);
+      line-height: 1.75;
+      margin-bottom: 12px;
+    }
+    .article-card ul,
+    .article-card ol {
+      padding-left: 20px;
+      margin-bottom: 14px;
+    }
+    .article-card strong { color: var(--white-2); }
+    .back-link {
+      display: inline-block;
+      margin: 0 0 16px;
+      color: var(--orange-yellow-crayola);
+      font-size: var(--fs-6);
+    }
+    .article-quote {
+      margin: 20px 0;
+      padding: 16px 20px;
+      border-left: 3px solid var(--orange-yellow-crayola);
+      border-radius: 0 12px 12px 0;
+      background: hsla(45, 100%, 72%, 0.06);
+    }
+    .article-quote p {
+      margin: 0;
+      color: var(--white-2);
+      font-size: var(--fs-4);
+      font-weight: var(--fw-500);
+    }
+  </style>
+</head>
+<body>
+  <main class="article-wrap">
+    <a class="back-link" href="../index.html">← Back to portfolio</a>
+
+    <article class="article-card">
+      <div class="article-meta">
+        <span>AI Governance</span>
+        <span>•</span>
+        <span>CIO100 Symposium · The Matrix Stage</span>
+        <span>•</span>
+        <time datetime="2026-11-25">Nov 25, 2026</time>
+      </div>
+
+      <h1>Your Artificial Intelligence Is Green — and Still Failing</h1>
+
+      <img class="article-hero" src="../assets/images/cio100-matrix-stage-2026.jpg" alt="Denis Gitau Njatha speaking on the CIO100 Matrix Stage in Diani, Kenya">
+
+      <p>
+        On 25 November 2026, I took the Matrix Stage at the CIO100 Symposium &amp; Awards in Diani under the track
+        <em>“What I Know That My CIO Doesn't.”</em> The argument was direct: the frontier risk in enterprise AI is no longer
+        server downtime or the classic perimeter breach. It is <strong>decision integrity</strong> — AI systems that stay online,
+        keep every infrastructure dashboard green, and silently decide badly.
+      </p>
+
+      <blockquote class="article-quote">
+        <p>“You were watching uptime. The adversary was watching your decisions.”</p>
+      </blockquote>
+
+      <h2>1. Silent Failure in Regulated Insurance</h2>
+      <p>
+        In regulated financial services, an AI system rarely announces that it has degraded. In the case I walked through,
+        fraud-monitoring referrals fell by roughly <strong>93% over nine weeks</strong>. Every infrastructure metric stayed green:
+        containers were healthy, latency was normal, and pipelines completed on schedule.
+      </p>
+      <p>
+        Nobody was paged because the estate was measuring uptime and pipeline health, not the distribution of what the model
+        was willing to refer. By the time a human notices a silent drift in claims triage, fraud scoring, or underwriting,
+        the financial and regulatory exposure has already compounded.
+      </p>
+
+      <h2>2. Three Frontier Threats</h2>
+      <p>
+        Production insurance AI now sits in front of three practical attack paths that leave the server up while corrupting the output:
+      </p>
+      <ul>
+        <li>
+          <strong>Small-scale data poisoning:</strong> On the order of 250 poisoned documents can backdoor a large language model,
+          altering behavior on specific triggers without moving aggregate accuracy benchmarks.
+        </li>
+        <li>
+          <strong>Adversarial evasion:</strong> Structured inputs crafted to slip past fraud-detection and underwriting models
+          while looking ordinary to standard schema validation.
+        </li>
+        <li>
+          <strong>RAG and indirect prompt injection:</strong> Instructions embedded inside retrieved documents that hijack
+          a policy or claims assistant through the very knowledge base it is configured to trust.
+        </li>
+      </ul>
+
+      <h2>3. Institutional Discipline Over Heroics</h2>
+      <blockquote class="article-quote">
+        <p>“If escalation depends on attendance, you do not have a control. You have hope.”</p>
+      </blockquote>
+      <p>
+        Resilience in AI governance cannot depend on a sharp engineer noticing an anomaly in a weekly review.
+        It requires dull, repeatable controls: continuous monitoring of model output distributions, data and prompt provenance,
+        named owners with binding containment SLAs, and immutable evidence captured at the moment of breach.
+      </p>
+
+      <h2>4. How BIMA Watchtower Holds That Line</h2>
+      <p>
+        That operating model is what we built in <strong>BIMA Watchtower (The Liability Watchtower)</strong> at The Monarch Insurance Company
+        (Team Monarch Insurance — BIMALAB, 2nd Runner-Up at the ITFN AI Challenge 2026 and recognised in the CIO100 Gold Mark of Excellence 2026).
+        It sits across claims triage, the customer policy chatbot, fraud monitoring, and SME underwriting:
+      </p>
+      <ul>
+        <li><strong>Deterministic severity routing:</strong> L1 Watch (observe distribution shifts), L2 Act (route to a named owner), and L3 Contain (24-hour containment SLA for critical exposure).</li>
+        <li><strong>Forensic evidence at breach:</strong> An append-only decision ledger paired with an immutable WORM Evidence Lockbox designed to pass a 30-day regulatory reconstruction test.</li>
+        <li><strong>Explicit regulatory mapping:</strong> Controls mapped directly to <strong>IRA Circular IRA/01/2024</strong>, the <strong>Insurance Act Cap 487 §203</strong>, <strong>Treating Customers Fairly (TCF)</strong>, and the <strong>Kenya Data Protection Act 2019 (§26 and §43)</strong> enforced through the ODPC.</li>
+      </ul>
+
+      <h2>5. The Monday Action Framework</h2>
+      <p>
+        Before your next leadership meeting, pick <strong>one</strong> production AI system and ask three questions:
+      </p>
+      <ol>
+        <li>If its decision distribution shifted by 40% over six weeks while the servers stayed green, who gets paged — and on what metric?</li>
+        <li>Who is the named owner with authority and a 24-hour SLA to contain or roll back that model without waiting for a committee?</li>
+        <li>If a regulator asks in 30 days why the system made a specific decision today, can you reconstruct the exact inputs, prompt or model version, and output from an immutable record?</li>
+      </ol>
+      <p>
+        If any of those three answers relies on someone happening to be in the room, you have the exact place to start.
+      </p>
+    </article>
+  </main>
+</body>
+</html>
