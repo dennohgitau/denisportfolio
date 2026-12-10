@@ -2660,6 +2660,24 @@ textarea.form-input::-webkit-resizer { display: none; }
   object-position: center;
 }
 
+.award-gallery {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.award-gallery-item { margin: 0; }
+
+.award-gallery-item img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  object-position: center 20%;
+  border-radius: 12px;
+  display: block;
+}
+
 .award-title { margin-bottom: 6px; }
 
 .award-meta {
@@ -2819,6 +2837,7 @@ textarea.form-input::-webkit-resizer { display: none; }
 
 @media (min-width: 580px) {
   .severity-list { grid-template-columns: repeat(3, 1fr); }
+  .award-gallery { grid-template-columns: repeat(2, 1fr); }
   .timeline .text-action { margin-left: 65px; }
 }
 
