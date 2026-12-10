@@ -157,3 +157,34 @@ for (let i = 0; i < navigationLinks.length; i++) {
 
   });
 }
+
+
+
+// in-page jumps between articles (awards <-> portfolio case study)
+const pageJumps = document.querySelectorAll("[data-goto]");
+
+for (let j = 0; j < pageJumps.length; j++) {
+  pageJumps[j].addEventListener("click", function () {
+    const target = this.dataset.goto;
+    const hash = this.dataset.gotoHash;
+    let destination = null;
+
+    for (let i = 0; i < navigationLinks.length; i++) {
+      if (navigationLinks[i].textContent.trim().toLowerCase() === target) {
+        destination = navigationLinks[i];
+        break;
+      }
+    }
+
+    if (destination) destination.click();
+
+    if (!hash) return;
+
+    window.setTimeout(function () {
+      const node = document.querySelector(hash);
+      if (!node) return;
+      const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      node.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
+    }, 60);
+  });
+}

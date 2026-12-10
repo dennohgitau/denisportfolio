@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="240" viewBox="0 0 400 240" role="img" aria-label="BIMA Watchtower AI governance layer">
+  <defs>
+    <linearGradient id="wt-bg" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#121214"/>
+      <stop offset="100%" stop-color="#2a2418"/>
+    </linearGradient>
+    <linearGradient id="wt-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffe071"/>
+      <stop offset="100%" stop-color="#d4b45a"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="240" fill="url(#wt-bg)"/>
+  <rect x="24" y="24" width="352" height="192" rx="12" fill="none" stroke="url(#wt-gold)" stroke-width="2" opacity="0.9"/>
+  <text x="200" y="78" text-anchor="middle" fill="#ffe071" font-family="Poppins, system-ui, sans-serif" font-size="12" font-weight="500" letter-spacing="2">AI GOVERNANCE</text>
+  <text x="200" y="112" text-anchor="middle" fill="#fafafa" font-family="Poppins, system-ui, sans-serif" font-size="22" font-weight="600">BIMA Watchtower</text>
+  <text x="200" y="140" text-anchor="middle" fill="#d6d6d6" font-family="Poppins, system-ui, sans-serif" font-size="13">Decision integrity for regulated insurance</text>
+  <text x="200" y="182" text-anchor="middle" fill="#ffe071" font-family="Poppins, system-ui, sans-serif" font-size="12">L1 Watch   /   L2 Act   /   L3 Contain</text>
+</svg>
